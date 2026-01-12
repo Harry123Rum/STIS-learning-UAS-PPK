@@ -1,0 +1,322 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.stis.learninghub"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:5:5-67
+11-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:6:5-79
+12-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:6:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.12.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+15        android:name="com.stis.learninghub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.12.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.12.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.stis.learninghub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.12.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.12.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:8:5-131:19
+21        android:name="com.stis.learninghub.LearningHubApplication"
+21-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:9:9-47
+22        android:allowBackup="true"
+22-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.12.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:icon="@android:drawable/sym_def_app_icon"
+26-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:11:9-58
+27        android:label="@string/app_name"
+27-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:12:9-41
+28        android:networkSecurityConfig="@xml/network_security_config"
+28-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:17:9-69
+29        android:roundIcon="@android:drawable/sym_def_app_icon"
+29-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:13:9-63
+30        android:supportsRtl="true"
+30-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:14:9-35
+31        android:testOnly="true"
+32        android:theme="@style/Theme.STISLearningHub"
+32-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:15:9-53
+33        android:usesCleartextTraffic="true" >
+33-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:16:9-44
+34
+35        <!-- Splash Screen / Launcher -->
+36        <activity
+36-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:21:9-29:20
+37            android:name="com.stis.learninghub.ui.auth.LoginActivity"
+37-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:22:13-50
+38            android:exported="true"
+38-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:23:13-36
+39            android:theme="@style/Theme.STISLearningHub.NoActionBar" >
+39-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:24:13-69
+40            <intent-filter>
+40-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:25:13-28:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:26:17-69
+41-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:26:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:27:17-77
+43-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:27:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <!-- Main Activity with Bottom Navigation -->
+48        <activity
+48-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:32:9-35:60
+49            android:name="com.stis.learninghub.ui.MainActivity"
+49-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:33:13-44
+50            android:exported="false"
+50-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:34:13-37
+51            android:theme="@style/Theme.STISLearningHub" />
+51-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:35:13-57
+52
+53        <!-- Auth Activities -->
+54        <activity
+54-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:38:9-41:72
+55            android:name="com.stis.learninghub.ui.auth.RegisterActivity"
+55-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:39:13-53
+56            android:exported="false"
+56-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:40:13-37
+57            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+57-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:41:13-69
+58        <activity
+58-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:43:9-46:61
+59            android:name="com.stis.learninghub.ui.profile.EditProfileActivity"
+59-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:44:13-59
+60            android:exported="false"
+60-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:45:13-37
+61            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+61-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:46:13-58
+62        <activity
+62-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:48:9-51:61
+63            android:name="com.stis.learninghub.ui.profile.ChangePasswordActivity"
+63-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:49:13-62
+64            android:exported="false"
+64-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:50:13-37
+65            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+65-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:51:13-58
+66
+67        <!-- Course Activities -->
+68        <activity
+68-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:54:9-57:61
+69            android:name="com.stis.learninghub.ui.courses.CourseDetailActivity"
+69-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:55:13-60
+70            android:exported="false"
+70-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:56:13-37
+71            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+71-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:57:13-58
+72        <activity
+72-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:59:9-62:61
+73            android:name="com.stis.learninghub.ui.courses.DigitalClassroomActivity"
+73-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:60:13-64
+74            android:exported="false"
+74-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:61:13-37
+75            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+75-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:62:13-58
+76
+77        <!-- Enrollment Activities -->
+78        <activity
+78-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:65:9-68:77
+79            android:name="com.stis.learninghub.ui.enrollments.EnrollmentActivity"
+79-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:66:13-62
+80            android:exported="false"
+80-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:67:13-37
+81            android:parentActivityName="com.stis.learninghub.ui.courses.CourseDetailActivity" />
+81-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:68:13-74
+82
+83        <!-- Review Activities -->
+84        <activity
+84-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:71:9-74:81
+85            android:name="com.stis.learninghub.ui.reviews.CreateReviewActivity"
+85-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:72:13-60
+86            android:exported="false"
+86-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:73:13-37
+87            android:parentActivityName="com.stis.learninghub.ui.courses.DigitalClassroomActivity" />
+87-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:74:13-78
+88
+89        <!-- Admin Activities -->
+90        <activity
+90-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:77:9-81:61
+91            android:name="com.stis.learninghub.ui.admin.CourseManagementActivity"
+91-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:78:13-62
+92            android:exported="false"
+92-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:79:13-37
+93            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+93-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:81:13-58
+94            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+94-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:80:13-69
+95        <activity
+95-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:83:9-87:79
+96            android:name="com.stis.learninghub.ui.admin.SessionManagementActivity"
+96-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:84:13-63
+97            android:exported="false"
+97-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:85:13-37
+98            android:parentActivityName="com.stis.learninghub.ui.admin.CourseManagementActivity"
+98-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:87:13-76
+99            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+99-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:86:13-69
+100        <activity
+100-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:89:9-93:80
+101            android:name="com.stis.learninghub.ui.admin.EditSessionActivity"
+101-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:90:13-57
+102            android:exported="false"
+102-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:91:13-37
+103            android:parentActivityName="com.stis.learninghub.ui.admin.SessionManagementActivity"
+103-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:93:13-77
+104            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+104-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:92:13-69
+105        <activity
+105-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:95:9-99:79
+106            android:name="com.stis.learninghub.ui.admin.CreateCourseActivity"
+106-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:96:13-58
+107            android:exported="false"
+107-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:97:13-37
+108            android:parentActivityName="com.stis.learninghub.ui.admin.CourseManagementActivity"
+108-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:99:13-76
+109            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+109-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:98:13-69
+110        <activity
+110-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:101:9-105:79
+111            android:name="com.stis.learninghub.ui.admin.EditCourseActivity"
+111-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:102:13-56
+112            android:exported="false"
+112-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:103:13-37
+113            android:parentActivityName="com.stis.learninghub.ui.admin.CourseManagementActivity"
+113-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:105:13-76
+114            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+114-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:104:13-69
+115        <activity
+115-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:107:9-111:80
+116            android:name="com.stis.learninghub.ui.admin.CreateSessionActivity"
+116-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:108:13-59
+117            android:exported="false"
+117-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:109:13-37
+118            android:parentActivityName="com.stis.learninghub.ui.admin.SessionManagementActivity"
+118-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:111:13-77
+119            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+119-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:110:13-69
+120        <activity
+120-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:113:9-117:61
+121            android:name="com.stis.learninghub.ui.admin.TutorApprovalActivity"
+121-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:114:13-59
+122            android:exported="false"
+122-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:115:13-37
+123            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+123-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:117:13-58
+124            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+124-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:116:13-69
+125        <activity
+125-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:119:9-123:61
+126            android:name="com.stis.learninghub.ui.admin.PaymentVerificationActivity"
+126-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:120:13-65
+127            android:exported="false"
+127-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:121:13-37
+128            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+128-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:123:13-58
+129            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+129-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:122:13-69
+130        <activity
+130-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:125:9-129:61
+131            android:name="com.stis.learninghub.ui.admin.UserManagementActivity"
+131-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:126:13-60
+132            android:exported="false"
+132-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:127:13-37
+133            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+133-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:129:13-58
+134            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+134-->D:\STIS\Tingkat 3\Semester 5\PPK\UTS_PPK\demo\mobile-app\app\src\main\AndroidManifest.xml:128:13-69
+135
+136        <provider
+136-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\5ac437853ce22cc4f70dc376ad89b568\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+137            android:name="androidx.startup.InitializationProvider"
+137-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\5ac437853ce22cc4f70dc376ad89b568\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+138            android:authorities="com.stis.learninghub.androidx-startup"
+138-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\5ac437853ce22cc4f70dc376ad89b568\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+139            android:exported="false" >
+139-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\5ac437853ce22cc4f70dc376ad89b568\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+140            <meta-data
+140-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\5ac437853ce22cc4f70dc376ad89b568\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+141                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+141-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\5ac437853ce22cc4f70dc376ad89b568\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+142                android:value="androidx.startup" />
+142-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\5ac437853ce22cc4f70dc376ad89b568\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+143            <meta-data
+143-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\8866a6b960f771cc1e53da512462582d\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+144                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+144-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\8866a6b960f771cc1e53da512462582d\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+145                android:value="androidx.startup" />
+145-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\8866a6b960f771cc1e53da512462582d\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+146            <meta-data
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+147                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+148                android:value="androidx.startup" />
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+149        </provider>
+150
+151        <uses-library
+151-->[androidx.window:window:1.0.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\b8bbfc8ad7fb709204f6c89bec5daf1c\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+152            android:name="androidx.window.extensions"
+152-->[androidx.window:window:1.0.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\b8bbfc8ad7fb709204f6c89bec5daf1c\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+153            android:required="false" />
+153-->[androidx.window:window:1.0.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\b8bbfc8ad7fb709204f6c89bec5daf1c\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+154        <uses-library
+154-->[androidx.window:window:1.0.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\b8bbfc8ad7fb709204f6c89bec5daf1c\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+155            android:name="androidx.window.sidecar"
+155-->[androidx.window:window:1.0.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\b8bbfc8ad7fb709204f6c89bec5daf1c\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+156            android:required="false" />
+156-->[androidx.window:window:1.0.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\b8bbfc8ad7fb709204f6c89bec5daf1c\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+157
+158        <receiver
+158-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+159            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+159-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+160            android:directBootAware="false"
+160-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+161            android:enabled="true"
+161-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+162            android:exported="true"
+162-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+163            android:permission="android.permission.DUMP" >
+163-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+164            <intent-filter>
+164-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+165                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+165-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+165-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+166            </intent-filter>
+167            <intent-filter>
+167-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+168                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+168-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+168-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+169            </intent-filter>
+170            <intent-filter>
+170-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+171                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+171-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+171-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+172            </intent-filter>
+173            <intent-filter>
+173-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+174                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+174-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+174-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HARRY PENTALEON\.gradle\caches\9.0-milestone-1\transforms\95534bd726c5df624a9db169c954d74b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+175            </intent-filter>
+176        </receiver>
+177    </application>
+178
+179</manifest>

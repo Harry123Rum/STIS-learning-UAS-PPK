@@ -1,0 +1,142 @@
+[
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_tutor_approval.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_tutor_approval.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_edit_session.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_edit_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_session_management.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_session_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_placeholder.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_user_management.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_user_management.xml"
+    },
+    {
+        "merged": "com.stis.learninghub.app-mergeDebugResources-51:/layout/fragment_tutor.xml",
+        "source": "com.stis.learninghub.app-main-54:/layout/fragment_tutor.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_admin_course.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_admin_course.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_course.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_course.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_edit_profile.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_create_course.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_create_course.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_change_password.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_create_review.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_create_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\fragment_admin.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\fragment_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_session.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_review.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_course_management.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_course_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_pending_tutor.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_pending_tutor.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_edit_course.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_edit_course.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_payment_verification.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_payment_verification.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_pending_payment.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_pending_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_enrollment.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_enrollment.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_create_session.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_create_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_admin_session.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_admin_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_course_detail.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_course_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_digital_classroom.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_digital_classroom.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_enrollment.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_enrollment.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_user.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\item_session_mini.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\item_session_mini.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\fragment_tutor.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\fragment_tutor.xml"
+    },
+    {
+        "merged": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-mergeDebugResources-51:\\layout\\fragment_my_enrollments.xml",
+        "source": "C:\\Users\\HARRY PENTALEON\\.gradle\\daemon\\9.0-milestone-1\\com.stis.learninghub.app-main-54:\\layout\\fragment_my_enrollments.xml"
+    }
+]

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.stis.learninghub"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="34" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <permission
+        android:name="com.stis.learninghub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.stis.learninghub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+
+    <application
+        android:name="com.stis.learninghub.LearningHubApplication"
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:debuggable="true"
+        android:extractNativeLibs="false"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@android:drawable/sym_def_app_icon"
+        android:supportsRtl="true"
+        android:testOnly="true"
+        android:theme="@style/Theme.STISLearningHub"
+        android:usesCleartextTraffic="true" >
+
+        <!-- Splash Screen / Launcher -->
+        <activity
+            android:name="com.stis.learninghub.ui.auth.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main Activity with Bottom Navigation -->
+        <activity
+            android:name="com.stis.learninghub.ui.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.STISLearningHub" />
+
+        <!-- Auth Activities -->
+        <activity
+            android:name="com.stis.learninghub.ui.auth.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.profile.EditProfileActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+        <activity
+            android:name="com.stis.learninghub.ui.profile.ChangePasswordActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+
+        <!-- Course Activities -->
+        <activity
+            android:name="com.stis.learninghub.ui.courses.CourseDetailActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+        <activity
+            android:name="com.stis.learninghub.ui.courses.DigitalClassroomActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity" />
+
+        <!-- Enrollment Activities -->
+        <activity
+            android:name="com.stis.learninghub.ui.enrollments.EnrollmentActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.courses.CourseDetailActivity" />
+
+        <!-- Review Activities -->
+        <activity
+            android:name="com.stis.learninghub.ui.reviews.CreateReviewActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.courses.DigitalClassroomActivity" />
+
+        <!-- Admin Activities -->
+        <activity
+            android:name="com.stis.learninghub.ui.admin.CourseManagementActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.SessionManagementActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.admin.CourseManagementActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.EditSessionActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.admin.SessionManagementActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.CreateCourseActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.admin.CourseManagementActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.EditCourseActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.admin.CourseManagementActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.CreateSessionActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.admin.SessionManagementActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.TutorApprovalActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.PaymentVerificationActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+        <activity
+            android:name="com.stis.learninghub.ui.admin.UserManagementActivity"
+            android:exported="false"
+            android:parentActivityName="com.stis.learninghub.ui.MainActivity"
+            android:theme="@style/Theme.STISLearningHub.NoActionBar" />
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.stis.learninghub.androidx-startup"
+            android:exported="false" >
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
+
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.DUMP" >
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>
